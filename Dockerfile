@@ -11,7 +11,7 @@ RUN /usr/bin/composer install \
     --classmap-authoritative \
     --working-dir=/opt/representer
 
-FROM php:8.4-cli-alpine@sha256:27dfa2ee8fca616cd19da27b5e14393f0345e531a258d19182fbb0534b17353f
+FROM php:8.4-cli-alpine@sha256:c9d55046ede7de592a7af08e95bad3d634c9872042ecc4dfc6c86309dc7a3f0e
 
 COPY --from=builder /opt/representer /opt/representer
 
